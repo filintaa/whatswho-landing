@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="purplePink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2C6FF"/>
+      <stop offset="100%" stop-color="#FFD1EC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#FDFAFE"/>
+  <circle cx="1060" cy="110" r="240" fill="#E2C6FF" fill-opacity="0.45"/>
+  <circle cx="140" cy="540" r="220" fill="#FFD1EC" fill-opacity="0.45"/>
+  <rect x="72" y="72" width="1056" height="486" rx="36" fill="#FFFFFF" stroke="#EFEFF5" stroke-width="2"/>
+  <rect x="120" y="130" width="210" height="38" rx="19" fill="#7C4DFF" fill-opacity="0.12"/>
+  <text x="225" y="155" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#7C4DFF">✨ Powered by AI</text>
+  <text x="120" y="238" font-family="system-ui, -apple-system, sans-serif" font-size="58" font-weight="800" fill="#14141A">Whatswho</text>
+  <text x="120" y="294" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#7C4DFF">Does your crush actually like you? 💘</text>
+  <text x="120" y="356" font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#646473">Read Hidden Signals · Ask Your Chat · Text Their AI Twin</text>
+  <rect x="120" y="410" width="240" height="60" rx="30" fill="#14141A"/>
+  <text x="240" y="447" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">1st Analysis Free</text>
+  <rect x="820" y="130" width="248" height="370" rx="32" fill="url(#purplePink)"/>
+  <text x="854" y="230" font-family="system-ui, -apple-system, sans-serif" font-size="64" font-weight="800" fill="#2B1E42">83%</text>
+  <text x="854" y="272" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#2B1E42">Overall Score</text>
+  <rect x="854" y="310" width="180" height="44" rx="14" fill="#FFFFFF" fill-opacity="0.82"/>
+  <text x="944" y="338" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#14141A">⚡ Fast Reply</text>
+  <rect x="854" y="368" width="180" height="44" rx="14" fill="#FFFFFF" fill-opacity="0.82"/>
+  <text x="944" y="396" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#14141A">⚖️ Balanced</text>
+</svg>
